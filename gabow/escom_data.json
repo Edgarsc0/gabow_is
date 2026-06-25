@@ -1,0 +1,161 @@
+{
+  "id": "ChIJ11_XBkz50YURyQoZon1W4T8",
+  "types": [
+    "secondary_school",
+    "university",
+    "school",
+    "educational_institution",
+    "point_of_interest",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "55 5729 6000",
+  "formattedAddress": "Unidad Profesional Adolfo López Mateos, ESCOM IPN, Av. Juan de Dios Bátiz, Nueva Industrial Vallejo, Gustavo A. Madero, 07320 Ciudad de México, CDMX, México",
+  "websiteUri": "https://www.escom.ipn.mx/",
+  "businessStatus": "OPERATIONAL",
+  "displayName": {
+    "text": "ESCOM - Escuela Superior de Cómputo - IPN",
+    "languageCode": "es"
+  },
+  "photos": [
+    {
+      "name": "places/ChIJ11_XBkz50YURyQoZon1W4T8/photos/AaVGc3no6xWmDJoNcZ6402b7h7CoiiM5Djrur7coPVS2p7gjVWWqXfaVCYD0xw1DughYG-3U9mwNzdSq1y0lJnGXsbBh2KhHIa1KhcTVyTEFY42GitoDqA8inZsAzlHixbAOBjGfhxJ7hdih3xGCuaIhoKxk6xegfVhzRzYvhfX_K2rGhEukOxVyJDRth1KrgMThTuSXEZCoDBLR4ENZIgA7L_jF_z7x4BmEmFLONSaY5rTIsaHOpJXr8zkxh-3IMS_OOnipvWCy3IdxyY5vFtSKpSeAEFSvrInDqtCkoB0wYq6law8L-sK6FmZSRd13lEdZ1DznkiUbE9iKHnqi-3OAOpqR2unhFZekUhxDPdm0qzf4y2JRipsxGTV3BaaVOhadHLfOKMmzInARmKjg1orVpcXbpA17HeX-YSTMtNY0i34",
+      "widthPx": 410,
+      "heightPx": 308,
+      "authorAttributions": [
+        {
+          "displayName": "IPN ESCOM",
+          "uri": "https://maps.google.com/maps/contrib/114466082558855025600",
+          "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocJmV9x4gxeZqQqMm5w9r51Zo_JCKDQqF-ic-3Xe0KmLjfuuhA=s100-p-k-no-mo"
+        }
+      ],
+      "flagContentUri": "https://www.google.com/local/imagery/report/?cb_client=maps_api_places.places_api&image_key=!1e10!2sCIHM0ogKEICAgIC67PvMaw&hl=es",
+      "googleMapsUri": "https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sCIHM0ogKEICAgIC67PvMaw!2e10!4m2!3m1!1s0x85d1f94c06d75fd7:0x3fe1567da2190ac9"
+    },
+    {
+      "name": "places/ChIJ11_XBkz50YURyQoZon1W4T8/photos/AaVGc3nK3A9RQHi4vA_OcJSkVUC_drch0lvyXJZPmd8kgZQbQsA-zrp8S7I-6QjDzcm9-2pHQXUQvsGIsnu2yfNGRcpxMT_F16UwL-0cKGarQL977pKuo1zi5J3htoKgCA9XV6bNyqu0X-ykTZjLZHFDiMlYNh6xssX8b4MRlKi6HnaIcEHXVg3XwRKqyvgo47-zbAyNNGFCZiTfNAHh0XIgPin2Pz0MTGg1VgCcGxce0jBsLYkmgnadPqkLvwlRR2bB7_dI1qkqIo81VO2-Gq22vjguiBceQUHgT8iJZiLDM3LPd5Uu2ekdJI3Zo_pb1BZJO41mIZ78pg69Y9lM3DN5rHI8TSyPedtFwUNynktdMtOl_R4Pmu06xBXmAswqqmgSyUea4xG1SW0GjQDmgntWclLBjTFhmbCnI8oAfFjgnn3iFQ",
+      "widthPx": 4032,
+      "heightPx": 3024,
+      "authorAttributions": [
+        {
+          "displayName": "Aarón Garcia",
+          "uri": "https://maps.google.com/maps/contrib/100435130665827050581",
+          "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjU1xJiAVmKvoN7s9--qvfXozcKtr2agmIs1Tnw5CDqmJOyjmpCs=s100-p-k-no-mo"
+        }
+      ],
+      "flagContentUri": "https://www.google.com/local/imagery/report/?cb_client=maps_api_places.places_api&image_key=!1e10!2sCIHM0ogKEICAgIC-sfTdWQ&hl=es",
+      "googleMapsUri": "https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sCIHM0ogKEICAgIC-sfTdWQ!2e10!4m2!3m1!1s0x85d1f94c06d75fd7:0x3fe1567da2190ac9"
+    },
+    {
+      "name": "places/ChIJ11_XBkz50YURyQoZon1W4T8/photos/AaVGc3l-46OvwLu5B_D8sYlds3-VlWboESufEClo_H6ynyww8XlxGq3b34uv0MRunr8rH-U5USG5SDmMa_sFiFjSP5j4nWkl7BD4dgIIW-YdrLppA9osw_9su3xONOsZ3caqaykuv1Pgm-xPa9OsyvQM5Atyf0bMCzimUXqfJ3KSXDfpv6sNbmTcbg94ngxY1bXjpi57vt9OpKgzFbKs0NIynyFADfO2GcjeewA-v4mw1qG325T_0Gr0dy8TLURPMj-XMXP8fqaZ63nKEYXs8wXDRAx93moEvB2YHGjRT6flHhS_tMAI9jilOwH3Y4v5_7TFlUgsHnydPxPk1R_0Q3KdzGy3UrJFa083Gihgbh2K0afiO8xGjduKuuqG51lf2Y63dnSAGUVbf0U4OLs_jgHBAWwjZ2Fx7uACrFFKIHOIjl8",
+      "widthPx": 4000,
+      "heightPx": 3000,
+      "authorAttributions": [
+        {
+          "displayName": "Gonzalez Aguilar Gael Nahum",
+          "uri": "https://maps.google.com/maps/contrib/115817438230520984322",
+          "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjXYAuhk2H-yZzcMfssRtbXo0_xQzAwGzKS5rFxkshoB2yvEhJp5=s100-p-k-no-mo"
+        }
+      ],
+      "flagContentUri": "https://www.google.com/local/imagery/report/?cb_client=maps_api_places.places_api&image_key=!1e10!2sCIHM0ogKEICAgICZ7IXRCA&hl=es",
+      "googleMapsUri": "https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sCIHM0ogKEICAgICZ7IXRCA!2e10!4m2!3m1!1s0x85d1f94c06d75fd7:0x3fe1567da2190ac9"
+    },
+    {
+      "name": "places/ChIJ11_XBkz50YURyQoZon1W4T8/photos/AaVGc3m4B2oQMVxcYxVmKu_tzyytNrCalv8AwoKDwAdc5j3KWbMXoG5bbBSPJVbZRlrbzKYzlbGD4qwQ9m9OGA3gZM9GNPvv5qTZdvzWpPk0dziq0Xww3XDHS6sw8UEg8iJBbRKkIFAHNtWeWL_H5ftEDVIt01fIQizIioqn8pDw7lRNF0gD8eFp1XxTFmpUve6SHKFjZfPHjvWKKkVqEaT12e55WSYnyGN36FzaJs2LXEExdz0iu2jP-_QoVuRGeBQNvZLXvmiX5c8hpvteH9o-zhnwOlYSne0bMefhR7FAo9h1xos1l_tmKqtGFYjlKqeLF65rFO-YWakHTu8qrGx3pdXaRiMEJawwnX9T-ALvlkn-gEk8kx1R8ZLc3kveQSepfNXqbuAT0ldwUJf5gYTUja26Q0OczTV7qBNm5cGLv3itDGg",
+      "widthPx": 4000,
+      "heightPx": 3000,
+      "authorAttributions": [
+        {
+          "displayName": "Daniel Felipe Silva Herrera",
+          "uri": "https://maps.google.com/maps/contrib/104222391353532601409",
+          "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjVvxayNKDpmyUAa6GCyRk8p1m0d55T7fO71xMsVs4tsI8VtrFrk=s100-p-k-no-mo"
+        }
+      ],
+      "flagContentUri": "https://www.google.com/local/imagery/report/?cb_client=maps_api_places.places_api&image_key=!1e10!2sCIHM0ogKEICAgID7ib7o6gE&hl=es",
+      "googleMapsUri": "https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sCIHM0ogKEICAgID7ib7o6gE!2e10!4m2!3m1!1s0x85d1f94c06d75fd7:0x3fe1567da2190ac9"
+    },
+    {
+      "name": "places/ChIJ11_XBkz50YURyQoZon1W4T8/photos/AaVGc3lEwx1fx5UiMLj68nr9IianeUdBn0Oq9BXJQvpWTLYs7JQV2GUSf9jhb9H2cix0KJ-SpjdlrXJ5TInTjW9q8YdnuAICHnSfLpqwOVugB8zwqviF5I66Ymx5byd_8tdc-NHzHpROAw-vyBq_qMNAF9gRWObVGQPj1XjWNv_ffdR1JEb5JvjNM_2OKF4w2Iy_NInpZda2QvOYuE0NV6g8c2RYWH9Q5UOLC85ssIy1KD2WhpkagJlkZLPk5advm6-aFwlRdK6XaaC_uYNXdRXP-AuRFvim67CuP2zCzNkVgSB_Lr7nxigzI0Oz2TnMTz6Zi5ZxxuoC0HYN_f4sqXV3yqX4WHkF_9SV9UysKLQB11h9Z26_culgM90bR8a1HAz7eiydhPpEKSmV_d3ijf4dkITNtHxYchhKCuI04lkIiFZdFA",
+      "widthPx": 4128,
+      "heightPx": 2322,
+      "authorAttributions": [
+        {
+          "displayName": "PacoCity",
+          "uri": "https://maps.google.com/maps/contrib/110855604977766665809",
+          "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjXvaLnn7BIJJD6UB1lYjHjMrXIBhRXBXML6mgawcIGKxkbCOE8d=s100-p-k-no-mo"
+        }
+      ],
+      "flagContentUri": "https://www.google.com/local/imagery/report/?cb_client=maps_api_places.places_api&image_key=!1e10!2sCIHM0ogKEICAgICB_JjeUw&hl=es",
+      "googleMapsUri": "https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sCIHM0ogKEICAgICB_JjeUw!2e10!4m2!3m1!1s0x85d1f94c06d75fd7:0x3fe1567da2190ac9"
+    },
+    {
+      "name": "places/ChIJ11_XBkz50YURyQoZon1W4T8/photos/AaVGc3nsjP5nVyf_BsTMQTU6-hbiike-yl7oYskNkbTmaJPdGZLOkj6JuppCoKtMiMSjRPOlP4IIWzGWRnpIaTJOZMuu1HZTQnqkxJM1wiQAOwFqx0A8l7rDcaBwCOyTXus_GVJ0PFL5AzaHkpiq_riE6EnrXOyynbvW1kw82YLW9snbq9iMznnrjdij17jkBha6BdFgxAvpWlvMRG4ulJnv2l85_vWgYlt7nhSScDAQ2DCkUuEVnRN7bE8x774pv9N5pXOroFUEyvayGrAwOLSAaRIRWQS3GcxwZsulMx7-9w8EPUbX0kbYR4qrv9tDqCdl9Ye0T-1MJmTxF65iLkYu4nxWgubXJLQYHSM72FCHBb8d_egSzLcO_nZrQoKrDqxMOJBqJdEHGLUNxsZULd2ZI-kL8KHtD-27X0KrLKc8ztDD6a79",
+      "widthPx": 4160,
+      "heightPx": 3120,
+      "authorAttributions": [
+        {
+          "displayName": "Carlos alberto Rodriguez espinosa",
+          "uri": "https://maps.google.com/maps/contrib/112025493640031382471",
+          "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocLll9hTgtaxgAO0T8fJWVFlcyIi5LzHL7E5COO4zJlAVhcaPA=s100-p-k-no-mo"
+        }
+      ],
+      "flagContentUri": "https://www.google.com/local/imagery/report/?cb_client=maps_api_places.places_api&image_key=!1e10!2sCIHM0ogKEICAgICa8Y7DqAE&hl=es",
+      "googleMapsUri": "https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sCIHM0ogKEICAgICa8Y7DqAE!2e10!4m2!3m1!1s0x85d1f94c06d75fd7:0x3fe1567da2190ac9"
+    },
+    {
+      "name": "places/ChIJ11_XBkz50YURyQoZon1W4T8/photos/AaVGc3mv22unizWBWWqaMbBVrgocQ6MGuPjYJ37OcRGr9WLTCl0pq5_G1_Xwvy_HuaIQ1_A8A0qaTT8LyDKeDDhmyWZbdai1gdzWVs1f9FpejgmK9oRdbyIFi3894qnKMeyLBcyoCJBW-EIzExzZcC-VgCR-Rsaj6l1a0-9EkxJGufo2PjUbM494J1GrNxKi5hHUoLnZLI7dep_L1CKz9XS__xDYuzMuHVA6spJftbCNicBt3HsUYsLjvr24XnYA0UQ1FXddWm3d1jBjsxfnbAMsnfpg8QA4mQjbxJAdFaGKe8udnFqR7UlOOM0oDk_gHkwhi0FQK-ZJEbnKFl6eSChlFF3Cd5Zd01JFpt4zWHHHqsKjUVHWMmC6qEbLTq5-BCySFBbLGWL8s6K3_uwYGk1rGx4S64ULvmkDFsTWM29RD5SSvTd6",
+      "widthPx": 3000,
+      "heightPx": 4000,
+      "authorAttributions": [
+        {
+          "displayName": "Borja editions (Borjaeditions)",
+          "uri": "https://maps.google.com/maps/contrib/116422557022764764062",
+          "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjX4IiVKxIxn361eXm_xf861weJg69NxBYi1yOtExrzvJsreRlHp=s100-p-k-no-mo"
+        }
+      ],
+      "flagContentUri": "https://www.google.com/local/imagery/report/?cb_client=maps_api_places.places_api&image_key=!1e10!2sCIHM0ogKEICAgID3qvScpAE&hl=es",
+      "googleMapsUri": "https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sCIHM0ogKEICAgID3qvScpAE!2e10!4m2!3m1!1s0x85d1f94c06d75fd7:0x3fe1567da2190ac9"
+    },
+    {
+      "name": "places/ChIJ11_XBkz50YURyQoZon1W4T8/photos/AaVGc3lqYakheLFVvrYAnv8-ycRBuKNoseA9iKZB-BmzRUkCfUh6ywpVr8X4n-94c7NyGKBDk6tLmt5K3FGfEKMIaNoeONLvZmCz4Gu_ukOscAB-3KbaivNsWb3zTF5I7aYfQn8GKPW_RfwbdpWmoTQdLTocbeMUSPXtO9fWhqvZnTKj5xKKFJ8tpFsVfzOk7cX9Cq_jHRXWmEEgm0gVU1bPNJkekJK67kcSuHmLQPp9_quav2_BQJjPpQOG0HD-Bp4mG-6seWOKHlmgjD_27wpr4cgXqtXnizugc3ERwJXVitjYvLXi55efNC6paRHbWFFTE8pOJoNbCEJGSmnB4lK3iWZIgOx32kV4MFLzIe1DNdfo3dkchJaw7NOaLBkaFsAeof82g645HO7CHBJFSHI3tvv71igXEIK6QCh6o5slw7xKMA",
+      "widthPx": 4608,
+      "heightPx": 3456,
+      "authorAttributions": [
+        {
+          "displayName": "Alan Misael Sánchez",
+          "uri": "https://maps.google.com/maps/contrib/111141241708918026929",
+          "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjVPduYJZwan6oT0aRP1L7y8DnyUtdQo_Wr6oAiSILIIiHzX82Twzw=s100-p-k-no-mo"
+        }
+      ],
+      "flagContentUri": "https://www.google.com/local/imagery/report/?cb_client=maps_api_places.places_api&image_key=!1e10!2sCIHM0ogKEICAgIDklPuTew&hl=es",
+      "googleMapsUri": "https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sCIHM0ogKEICAgIDklPuTew!2e10!4m2!3m1!1s0x85d1f94c06d75fd7:0x3fe1567da2190ac9"
+    },
+    {
+      "name": "places/ChIJ11_XBkz50YURyQoZon1W4T8/photos/AaVGc3ldAgWUn9uZuXqChhaUFo0ISUm0pncPY8tf0ew12D2I6rWQaYeGq2tsMzx7utsBctAtM7Z9-TwaLNPzq1xmr2NRRzPu3mxwofdxuujfm51Mj92w4mgFpHW_qlyNXN3ZSOR-ScLOIMvi08qOYtozAPeT9wzPpzq1IJNv-KBq_55BDuLTgVMXlqZqpuZl4Ur17Itds3SQz5b6bXvDWVBUO2zHpAmz6HKW10zyJ38gNPZmi_bXHd7MXUOqi4eqa6JwA6DhngYq8xqDyk8rs1BxQ4DwItGsL-9uQL873pt6230SsdaSIaJbFwq5sEQU8IF9x5VW6oDf3-UlEVSdfjWqzOJZ2gNFzdULcVuO6QuUn9tPKTA1ylRg4tYg9A9Ag98o2GaGOH2J9AykJdJ4dme7Dx4WqNeUWRdurrl1JdBS_phHKK4",
+      "widthPx": 4608,
+      "heightPx": 3456,
+      "authorAttributions": [
+        {
+          "displayName": "Alan Misael Sánchez",
+          "uri": "https://maps.google.com/maps/contrib/111141241708918026929",
+          "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjVPduYJZwan6oT0aRP1L7y8DnyUtdQo_Wr6oAiSILIIiHzX82Twzw=s100-p-k-no-mo"
+        }
+      ],
+      "flagContentUri": "https://www.google.com/local/imagery/report/?cb_client=maps_api_places.places_api&image_key=!1e10!2sCIHM0ogKEICAgIDklIfB3wE&hl=es",
+      "googleMapsUri": "https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sCIHM0ogKEICAgIDklIfB3wE!2e10!4m2!3m1!1s0x85d1f94c06d75fd7:0x3fe1567da2190ac9"
+    },
+    {
+      "name": "places/ChIJ11_XBkz50YURyQoZon1W4T8/photos/AaVGc3nc2trQ3wUkQ5gJmBIyL1uqbdpSMg-lmOzksWyy8pcMAJuUPzKJJg4WLdfrpTPXOQgdPLbGnFSV8p8D8vSIOBGseskP5liJ0faksYMbZPjNwnb367_prRNYtONoKjS0WvzDPEwLCXQMfCJFA5tuXj1vlSmkolbxBKeVYuZGdwQTIG1UrsYgomybGH0s-glKAhNRAlv1K8oVF1Qi3uEJZFUebqnKily7z4DZTFqNnntBqceLpqMzcaPw6AGjAvrsR4X7lK8a3JQmDFrUsJ5KU2d7yLnkcNvHpkhgcPz-HajGQl-4W2qUcCeC8EyP65yeEoONrBYtc_qfzO5C2HIa5RRP0qj-hKrrj1CN3L1CVgbGbwC9kspVEmM1cbs0tFoh9KFqD_1qyGlLNt-F5OxF5Fgrj1RM3plul63pomLHvb1Oug",
+      "widthPx": 4608,
+      "heightPx": 3456,
+      "authorAttributions": [
+        {
+          "displayName": "Rodríguez Palacios José Ángel",
+          "uri": "https://maps.google.com/maps/contrib/102096393830783609590",
+          "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjVZR89Y2VtlozSNPjNHF3p9h_qRycKS7S9KEddWz1kecwjQ6nn4=s100-p-k-no-mo"
+        }
+      ],
+      "flagContentUri": "https://www.google.com/local/imagery/report/?cb_client=maps_api_places.places_api&image_key=!1e10!2sCIHM0ogKEICAgIDu5ezoaA&hl=es",
+      "googleMapsUri": "https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sCIHM0ogKEICAgIDu5ezoaA!2e10!4m2!3m1!1s0x85d1f94c06d75fd7:0x3fe1567da2190ac9"
+    }
+  ]
+}
